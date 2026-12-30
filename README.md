@@ -1,5 +1,9 @@
-# Hi there, I'm Jithin Binoy 👋 
-
+<h1 align="start">
+  Hi there, I'm Jithin Binoy 👋
+  <a href="https://jithinbinoy.vercel.app" style="text-decoration: none;">
+    🔗
+  </a>
+</h1>
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;React+%26+Next.js+Specialist;Building+Scalable+Web+Apps;Real-time+Desktop+Solutions" alt="Typing SVG" />
 </p>
